@@ -1,0 +1,2 @@
+import mongoose from 'mongoose';
+export const Ticket = mongoose.model('Ticket', new mongoose.Schema({ subject: { type: String, required: true, trim: true }, description: { type: String, required: true, trim: true }, orderNumber: String, priority: { type: String, enum: ['Low', 'Medium', 'High'], default: 'Medium' }, status: { type: String, enum: ['Open', 'Resolved'], default: 'Open' }, resolution: String }, { timestamps: true }));
